@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+  <title>Cyber Guardian - Tablet View</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Inter, sans-serif;
+      background-color: #F0F4FF;
+      display: flex;
+      min-height: 100vh;
+    }
+    /* Side navigation */
+    .side-nav {
+      width: 200px;
+      background: #FFFFFF;
+      border-right: 1px solid #E5E7EB;
+      display: flex;
+      flex-direction: column;
+      padding-top: 2rem;
+    }
+    .side-nav a {
+      font-size: 1rem;
+      color: #2563EB;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+    }
+    .side-nav a + a {
+      margin-top: 0.5rem;
+    }
+    /* Main content */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .header {
+      background: #2563EB;
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      padding: 1rem 1.5rem;
+    }
+    .header .logo {
+      width: 2rem;
+      height: 2rem;
+      background: #FFF;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1rem;
+    }
+    .header .logo svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      fill: #2563EB;
+    }
+    .header h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    .container {
+      padding: 1.5rem;
+      flex: 1;
+      overflow-y: auto;
+    }
+    .section-title {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #1E293B;
+      margin-bottom: 0.5rem;
+    }
+    .card {
+      background: #FFF;
+      border-radius: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    /* Usage Dashboard */
+    .usage-card .time {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: #1E293B;
+    }
+    .usage-card .label {
+      font-size: 0.875rem;
+      color: #6B7280;
+      margin-bottom: 0.75rem;
+    }
+    .usage-card .progress-bar {
+      width: 100%;
+      height: 0.75rem;
+      background: #DBEAFE;
+      border-radius: 0.375rem;
+      overflow: hidden;
+    }
+    .usage-card .progress-bar .fill {
+      width: 80%;
+      height: 100%;
+      background: #10B981;
+    }
+    /* Alerts */
+    .alerts-card {
+      background: #FEF2F2;
+      border: 1px solid #FEE2E2;
+    }
+    .alerts-card .alert-text {
+      font-size: 1rem;
+      color: #B91C1C;
+      margin-bottom: 0.25rem;
+    }
+    .alerts-card .timestamp {
+      font-size: 0.75rem;
+      color: #6B7280;
+      margin-bottom: 0.75rem;
+    }
+    .alerts-card .alert-bar {
+      width: 100%;
+      height: 0.75rem;
+      background: #FEE2E2;
+      border-radius: 0.375rem;
+      overflow: hidden;
+    }
+    .alerts-card .alert-bar .fill {
+      width: 35%;
+      height: 100%;
+      background: #B91C1C;
+    }
+    /* Tip */
+    .tip-card .tip-text {
+      font-size: 0.875rem;
+      font-style: italic;
+      color: #374151;
+      margin-bottom: 1rem;
+    }
+    .tip-card .tip-action {
+      font-size: 0.875rem;
+      color: #2563EB;
+    }
+    /* Footer */
+    .footer {
+      text-align: center;
+      font-size: 0.875rem;
+      color: #6B7280;
+      padding: 1rem 0;
+      border-top: 1px solid #E5E7EB;
+    }
+  </style>
+</head>
+<body>
+  <nav class="side-nav">
+    <a href="#">Dashboard</a>
+    <a href="#">Alerts</a>
+    <a href="#">Learn</a>
+  </nav>
+  <div class="main">
+    <header class="header">
+      <div class="logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 .587l3.668 7.431L24 9.587l-6 5.847L19.335 24 12 20.016 4.665 24 6 15.434 0 9.587l8.332-1.569L12 .587z"/>
+        </svg>
+      </div>
+      <h1>Cyber Guardian</h1>
+    </header>
+    <div class="container">
+      <!-- Usage Dashboard -->
+      <div class="section-title">Usage Dashboard</div>
+      <div class="card usage-card">
+        <div class="time">4h 12m</div>
+        <div class="label">of Daily Goal</div>
+        <div class="progress-bar"><div class="fill"></div></div>
+      </div>
+      <!-- Security Alerts -->
+      <div class="section-title">Recent Alerts</div>
+      <div class="card alerts-card">
+        <div class="alert-text">• Phishing link detected</div>
+        <div class="timestamp">Just now</div>
+        <div class="alert-bar"><div class="fill"></div></div>
+      </div>
+      <!-- Daily Safety Tip -->
+      <div class="section-title">Daily Safety Tip</div>
+      <div class="card tip-card">
+        <div class="tip-text">“Use two-factor authentication whenever possible.”</div>
+        <div class="tip-action">Tap to learn more →</div>
+      </div>
+    </div>
+    <footer class="footer">© 2025 Cyber Guardian</footer>
+  </div>
+</body>
+</html>
